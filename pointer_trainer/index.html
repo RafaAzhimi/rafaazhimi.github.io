@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Pointer Trainer leaderboard powered by Firestore." />
+    <title>Pointer Trainer Leaderboard</title>
+    <link rel="icon" href="favicon.ico" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    
+    <header class="site-header">
+        <div class="nav-shell">
+            <a class="brand" href="https://rafaazhimi.github.io" aria-label="rafaazhimi main menu">
+                <img src="favicon.ico" class="brand-mark" alt="" />
+                <span class="brand-name">rafaazhimi</span>
+            </a>
+
+            <nav class="tabs" aria-label="Primary navigation">
+                <button class="tab-button is-active" type="button" data-tab-target="leaderboard">Leaderboard</button>
+                <button class="tab-button" type="button" data-tab-target="settings">Settings</button>
+            </nav>
+
+            <span class="session-chip" id="scores-count">0 Submissions</span>
+        </div>
+    </header>
+
+    <main class="page-shell" id="main">
+        <div class="content-stack">
+            <section class="view is-active" id="leaderboard-view" data-view="leaderboard" aria-labelledby="leaderboard-title">
+                <div class="view-heading">
+                    <div>
+                        
+                        <h1 id="leaderboard-title">Scores</h1>
+                    </div>
+                    <button class="secondary-button" id="refresh-button" type="button">Refresh</button>
+                </div>
+
+                <div class="status-line" id="leaderboard-status" role="status" aria-live="polite"></div>
+                <ul class="score-list" id="score-list" aria-live="polite"></ul>
+            </section>
+
+            <section class="view" id="settings-view" data-view="settings" aria-labelledby="settings-title">
+                <div class="view-heading">
+                    <div>
+                        
+                        <h1 id="settings-title">Settings</h1>
+                    </div>
+                </div>
+
+                <section class="settings-panel" aria-labelledby="theme-title">
+                    <div class="panel-header">
+                        <div>
+                            
+                            <h2 id="theme-title">Theme</h2>
+                        </div>
+                        <label class="theme-toggle">
+                            <input id="theme-toggle" type="checkbox" checked />
+                            <span class="toggle-track" aria-hidden="true"></span>
+                            <span class="toggle-label" id="theme-label">Dark</span>
+                        </label>
+                    </div>
+                </section>
+            </section>
+        </div>
+
+        <aside class="side-panel" aria-label="Leaderboard summary">
+            <section class="side-section">
+                
+                <dl class="metric-list">
+                    <div>
+                        <dt>Total Submitted</dt>
+                        <dd id="side-score-count">0</dd>
+                    </div>
+                </dl>
+            </section>
+            <section class="side-section">
+                <a href="https://rafaazhimi.github.io/pointer_trainer">
+                  Return To Game
+                </a>
+            </section>  
+        </aside>
+    </main>
+
+    <script type="module" src="app.js"></script>
+</body>
+
+</html>
